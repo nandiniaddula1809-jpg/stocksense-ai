@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+yfinance
+pandas
+plotly
+requests
+openai
+groq
+python-dotenv
+aiofiles
+pydantic-settings
+pydantic[email]
